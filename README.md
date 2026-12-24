@@ -5,7 +5,9 @@
 [![Legal Technology](https://img.shields.io/badge/Legal_Technology-7C3AED?style=for-the-badge&logo=googlescholar&logoColor=white)](#user-content-legal-technology)
 [![Knowledge Management](https://img.shields.io/badge/Knowledge_Management-EA580C?style=for-the-badge&logo=obsidian&logoColor=white)](#user-content-knowledge-management)
 
-## About Me
+<details>
+
+<summary>About Me（點擊展開完整介紹）</summary>
 
 探索人工智慧、金融市場與法律科技的跨領域應用，致力於將知識轉化為實用的軟體與自動化系統。
 
@@ -48,3 +50,5 @@ I explore how artificial intelligence, financial markets, and legal technology i
 | Database 資料庫 | SQLite, DuckDB |
 | Finance 金融 | FinLab, TradingView, Pine Script |
 | Tools 工具 | Git, GitHub, Orca, Docker |
+
+</details>
