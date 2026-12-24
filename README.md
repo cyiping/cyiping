@@ -41,14 +41,4 @@ I explore how artificial intelligence, financial markets, and legal technology i
 - Automated Knowledge Extraction（自動化知識擷取）
 - Multimedia Processing & Transcription（多媒體處理與轉錄）
 
-## Tech Stack
-
-| Category 類別 | Technologies 技術 |
-| --- | --- |
-| Languages 語言 | Python, TypeScript, JavaScript, SQL |
-| AI 人工智慧 | OpenAI, Codex, MCP, Whisper |
-| Database 資料庫 | SQLite, DuckDB |
-| Finance 金融 | FinLab, TradingView, Pine Script |
-| Tools 工具 | Git, GitHub, Orca, Docker |
-
 </details>
